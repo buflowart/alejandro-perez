@@ -138,7 +138,3 @@ footer .links { align-items:center; }
 #reel::backdrop { background:rgba(8,7,9,.95); }
 #reel video { display:block; width:100%; aspect-ratio:16/9; background:#000; }
 #reel button { position:absolute; right:6px; top:-50px; width:44px; height:44px; background:none; border:0; color:var(--ink); font-size:22px; cursor:pointer; }
-
-/* rey con la bola: en el celular se corre para que entren la bola y la cara */
-.band .king { object-position:50% 15%; }
-@media (max-width: 860px) { .band .king { object-position:9% 15%; } }
