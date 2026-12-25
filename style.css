@@ -138,3 +138,10 @@ footer .links { align-items:center; }
 #reel::backdrop { background:rgba(8,7,9,.95); }
 #reel video { display:block; width:100%; aspect-ratio:16/9; background:#000; }
 #reel button { position:absolute; right:6px; top:-50px; width:44px; height:44px; background:none; border:0; color:var(--ink); font-size:22px; cursor:pointer; }
+
+/* rey: en escritorio, foto ancha y franja mas alta para que no se corte */
+.band.tall img { object-position:50% 10%; }
+@media (min-width: 861px) {
+  .band.tall { height:clamp(420px, 92vh, 1060px); }
+  .band.tall img { top:-6%; height:112%; object-position:50% 20%; }
+}

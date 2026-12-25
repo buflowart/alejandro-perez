@@ -88,7 +88,7 @@
 // parallax suave en las fotos a sangre
 const bands = [...document.querySelectorAll('.band img')];
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const px = () => { for (const im of bands) { const r = im.parentNode.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) continue; im.style.transform = `translateY(${(r.top + r.height / 2 - innerHeight / 2) * -.12}px)`; } };
+  const px = () => { for (const im of bands) { const r = im.closest('.band').getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) continue; im.style.transform = `translateY(${(r.top + r.height / 2 - innerHeight / 2) * -.12}px)`; } };
   addEventListener('scroll', () => requestAnimationFrame(px), { passive: true }); px();
 }
 
