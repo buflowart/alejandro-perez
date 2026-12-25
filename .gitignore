@@ -1,6 +1,9 @@
 # solo se publica lo que usa index.html
 /*
 !/index.html
+!/light.html
+!/style.css
+!/app.js
 !/.gitignore
 !/files/
 !/imagenes/
